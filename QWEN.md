@@ -1,0 +1,1 @@
+- The user is working on a project to create an interactive C++ textbook web app using React, Vite, TypeScript, and Tailwind CSS. The project structure includes a `todo.md` file outlining detailed steps for implementation, a `cpp-spa` directory for the web app, and a `Textbook` directory for the Markdown content. I am to assist in implementing this plan.
