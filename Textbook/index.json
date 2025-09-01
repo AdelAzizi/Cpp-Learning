@@ -1,0 +1,77 @@
+[
+  {
+    "id": "chapter1",
+    "title": "فصل 01 - مقدمه و نصب",
+    "path": "chapter1.md"
+  },
+  {
+    "id": "chapter2",
+    "title": "فصل 02 - ساختار پایهٔ برنامه",
+    "path": "chapter2.md"
+  },
+  {
+    "id": "chapter3",
+    "title": "فصل 03 - ورودی/خروجی و Streams",
+    "path": "chapter3.md"
+  },
+  {
+    "id": "chapter4",
+    "title": "فصل 04 - انواع داده‌ها و عملگرها",
+    "path": "chapter4.md"
+  },
+  {
+    "id": "chapter5",
+    "title": "فصل 05 - اعلان‌ها، تعریف‌ها، Scope و ODR",
+    "path": "chapter5.md"
+  },
+  {
+    "id": "chapter6",
+    "title": "فصل 06 - ثوابت و رفرنس‌ها",
+    "path": "chapter6.md"
+  },
+  {
+    "id": "chapter7",
+    "title": "فصل 07 - شرط‌ها و حلقه‌ها",
+    "path": "chapter7.md"
+  },
+  {
+    "id": "chapter8",
+    "title": "فصل 08 - توابع",
+    "path": "chapter8.md"
+  },
+  {
+    "id": "chapter9",
+    "title": "فصل 09 - مدیریت فایل و خطا",
+    "path": "chapter9.md"
+  },
+  {
+    "id": "chapter10",
+    "title": "فصل 10 - مفاهیم شیءگرایی (OOP)",
+    "path": "chapter10.md"
+  },
+  {
+    "id": "chapter11",
+    "title": "فصل 11 - اشاره‌گرها و مدیریت حافظه",
+    "path": "chapter11.md"
+  },
+  {
+    "id": "chapter12",
+    "title": "فصل 12 - namespaceها و کتابخانه‌های استاندارد",
+    "path": "chapter12.md"
+  },
+  {
+    "id": "chapter13",
+    "title": "فصل 13 - قالب‌ها (Templates)",
+    "path": "chapter13.md"
+  },
+  {
+    "id": "chapter14",
+    "title": "فصل 14 - سربارگذاری عملگرها (Operator Overloading)",
+    "path": "chapter14.md"
+  },
+  {
+    "id": "chapter15",
+    "title": "فصل 15 - جمع‌بندی و مرور",
+    "path": "chapter15.md"
+  }
+]
